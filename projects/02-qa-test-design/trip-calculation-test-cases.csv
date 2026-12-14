@@ -1,0 +1,26 @@
+,Cálculo del tiempo y el costo del viaje,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6
+0, ID del caso de prueba,Nombre del caso de prueba,Condición previa,Número de pasos,Descripción de los pasos,Resultado esperado,Estado
+1,p-1,El tiempo de conducción y el costo de un viaje en un automóvil compartido en Urban Routes con una hora de inicio de 18:01-22:00,Abrir el servicio de Urban Routes,1,"Introducir un destino 4201 whittier Blvd en el campo 
+Desde","( 3,8 /. 25 = 9,12 x 60 = 9,12 x $ 0,1 = $ 0,912 )",
+2,,,,2,introducir un destino 1919 Bay St en el campo Hasta,,
+3,,,,,,,
+4,,,,,,,
+5,,,,,,,
+6,p-2,El tiempo de conducción y el costo de un viaje en un automóvil compartido en Urban Routes con una hora de inicio de 22:01 - 00:00,Abrir el servicio de Urban Routes,1.,Introducir un destino 1717 E 7th St en el campo Desde,"( 1,5 / 45 = 0,03 x 60 = 1,8 x $ 0,1 = $ 0,18",
+7,,,,2.,"Introducir un destino East 2nd Street, 601 en el campo 
+Hasta",,
+8,,,,,,,
+9,,,,,,,
+10,,,,,,,
+11,p-3,El tiempo de conducción y el costo de un viaje en un automóvil compartido en Urban Routes con una hora de inicio de 00:01 - 08:00,Abrir el servicio de urban routes ,1.,introducir un destino 1811 E 20 th St en el campo Desde,"( 2,7 / 45 = 0,06 x 60 = 3,6 x $ 0,1 = 0,36)",
+12,,,,2.,introducir un destino 1717 E 7th St en el campo Hasta,,
+13,,,,,,,
+14,,,,,,,
+15,,,,,,,
+16,p-4,El tiempo de conducción y el costo de un viaje en un automóvil compartido en Urban Routes con una hora de inicio de 08:01 - 12:00,Abrir el servicio de urban routes ,1.,introducir un destino 615 S Broadway en el campo Desde,"( 3,5 / 30 = 0,116 x 60 = 6,6 x $ 0,1 = 0,66)",
+17,,,,2. ,introducir un destino 4201 Whittier Blvd en el campo Hasta,,
+18,,,,,,,
+19,,,,,,,
+20,,,,,,,
+21,p-5,El tiempo de conducción y el costo de un viaje en un automóvil compartido en Urban Routes con una hora de inicio de 12:01 - 18:00,Abrir el servicio de urban routes,1.,introducir un desino 1300 1st St en el campo desde ,"( 0 / 40 = 0 x 60 = 0 x $ 0,1 = 0)",
+22,,,,2.,introducir un destino 1300 1st St en el campo Hasta ,,
