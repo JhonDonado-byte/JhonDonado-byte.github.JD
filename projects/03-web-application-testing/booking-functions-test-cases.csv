@@ -1,0 +1,49 @@
+,Casos de prueba y pruebas: la lógica de las funciones de reserva,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8
+0,,,,,,,,,
+1,ID del caso de prueba,Nombre del caso de prueba,Precondiciones,Número de pasos,Descripción de los pasos,Resultado esperado,Versión,Estado,Enlace al informe de errores
+2,p-1,"Comprobación de la lógica de la reserva al rellenar los campos Desde y Hasta
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón ""Reservar"".
+",1,Agregar licencia de conducir,"En el centro de la pantalla aparecerá una ventana con el título ""Automóvil reservado"". En su interior se encuentra la marca, número de placa, ícono y dirección del vehículo, así como el costo del trayecto y el temporizador que muestra el tiempo de espera gratuito.","Google Chrome:
+800x600
+",APROBADO,
+3,,,,2,Agregar tarjeta bancaria,,,,
+4,,,,3,Hacer clic en el botón de reserva,,,,
+5,p-2,"Verificación de la lógica de la reserva al eliminar los campos “Desde” y “Hasta”
+ ","
+
+1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón ""Reservar"".
+",1,se elimina el campo desde,se mostrara el precio por minuto,"Chrome:
+800x600", no aprobada,B1-11
+6,,,,2,se elimina el campo hasta ,,,,
+7,,,,,,,,,
+8,,,,,,,,,
+9,,,,,,,,,
+10,p-3,"Verificación de la lógica de cancelación de la reserva
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón ""Reservar"".
+",1,agregar licencia de conducir,se cancela la reservacion,"Chrome:
+800x600",no aprobada,B1-12
+11,,,,2,agregar tarjeta bancaria,,,,
+12,,,,3,hacer clic en el boton reserva ,,,,
+13,,,,4,hacer clic en boton cancelar,,,,
+14,,,,,,,,,
+15,p-4,,,,,,,,
+16,,,,,,,,,
+17,,,,,,,,,
+18,,,,,,,,,
+19,,,,,,,,,
+20,p-5,,,,,,,,
