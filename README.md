@@ -13,12 +13,12 @@ Portafolio académico de QA manual y automatización. Formación QA Engineer en 
 ## Trayectoria formativa
 | Sprint | Tema | Evidencia disponible |
 |---|---|---|
-| 1 | Introducción a QA | Entrega original pendiente |
-| 2 | Diseño de pruebas | Entrega original pendiente |
-| 3 | Pruebas web | Entrega original pendiente |
-| 4 | Pruebas API | Colección original pendiente |
+| 1 | Introducción a QA | [Urban Routes: regresión](projects/01-urban-routes-regression-testing/) |
+| 2 | Diseño de pruebas | [Urban Routes: diseño](projects/02-qa-test-design/) |
+| 3 | Pruebas web | [Urban Routes: pruebas web](projects/03-web-application-testing/) |
+| 4 | Pruebas API | [Urban Grocers: API manual](projects/04-rest-api-testing/) |
 | 5 | Preparación de carrera | Perfil profesional |
-| 6 | Pruebas móviles | Documentación de proyecto |
+| 6 | Pruebas móviles | [Urban.Lunch: checklist original](projects/06-urban-lunch-mobile-testing/) |
 | 7 | Bases de datos | Scripts originales pendientes |
 | 8 | Automatización API | Código en Urban Grocers |
 | 9 | Automatización web | Código en Urban Routes |
