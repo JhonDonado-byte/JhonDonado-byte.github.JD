@@ -7,8 +7,8 @@ Portafolio académico de QA manual y automatización. Formación QA Engineer en 
 |---|---|---|
 | Urban Grocers | Python, pytest, Requests | [Código](https://github.com/JhonDonado-byte/qa-project-Urban-Grocers-app-es) (privado) |
 | Urban Routes | Selenium, Python, pytest | [Código](https://github.com/JhonDonado-byte/qa-project-Urban-Routes-es) (privado) |
-| Urban Scooter móvil | Android Studio, Jira | [Documentación](https://github.com/JhonDonado-byte/Pruebas-de-aplicaciones-m-viles) |
-| API Testing | HTTP, Postman | [Índice](https://github.com/JhonDonado-byte/api_stand_tests) |
+| Urban Scooter — proyecto final | Web, Android, API, SQL, Jira | [Evidencias originales](projects/10-urban-scooter-final-qa/) |
+| API Testing | HTTP, Postman | [Casos originales](projects/04-rest-api-testing/) |
 
 ## Trayectoria formativa
 | Sprint | Tema | Evidencia disponible |
@@ -19,10 +19,10 @@ Portafolio académico de QA manual y automatización. Formación QA Engineer en 
 | 4 | Pruebas API | [Urban Grocers: API manual](projects/04-rest-api-testing/) |
 | 5 | Preparación de carrera | Perfil profesional |
 | 6 | Pruebas móviles | [Urban.Lunch: checklist original](projects/06-urban-lunch-mobile-testing/) |
-| 7 | Bases de datos | Scripts originales pendientes |
+| 7 | Bases de datos | [SQL y Linux](projects/07-sql-linux-log-analysis/) |
 | 8 | Automatización API | Código en Urban Grocers |
 | 9 | Automatización web | Código en Urban Routes |
-| 10 | Proyecto final | Entrega original pendiente |
+| 10 | Proyecto final | [Urban Scooter: QA integral](projects/10-urban-scooter-final-qa/) |
 
 ## Portafolio web
 Abrir index.html para consultar la página existente. Los archivos HTML originales se conservan. No se ha verificado el despliegue de GitHub Pages.
