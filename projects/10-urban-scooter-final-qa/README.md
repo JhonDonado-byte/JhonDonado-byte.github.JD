@@ -17,7 +17,7 @@ Validar funcionalidades web, móviles y API del servicio de alquiler de scooters
 
 ## Resultados históricos
 - Estado del pedido: 30 aprobados y 1 no aprobado.
-- Validación de formularios: 11 aprobados y 19 no aprobados (estados originales; verificar significado de los estados en casos negativos).
+- Validación de formularios: 12 aprobados y 18 no aprobados (estados originales; verificar significado de los estados en casos negativos).
 - Android: resultados narrativos originales, incluyendo fallos de notificación, reaparición de aviso sin Internet, orientación y respuesta incorrecta de login. Algunos escenarios quedaron bloqueados por la ausencia de notificación.
 - API: 16 aprobados y 2 no aprobados.
 - Referencias de defectos recuperadas: T2-1, JHON-1, JHON-2. No equivalen al total de defectos reportados durante el proyecto.
