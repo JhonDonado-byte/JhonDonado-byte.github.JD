@@ -1,0 +1,249 @@
+"13","CASO DE PRUEBA","PRECONDICIONES","DATOS DE PRUEBA","PASOS","Resultado esperado","Resultado obtenido","Estatus","enlace de error"
+"1","entrega exitosa con valores dentro de rango válido","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctamente","Método + Endpoint:
+POST /order-and-go/v1/delivery
+
+{
+  ""deliveryTime"": 9,
+  ""productsCount"": 10,
+  ""productsWeight"": 5
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 5,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","POSITIVO",""
+"2","Campos obligatorios correctos (valores límite inferiores)","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+
+{
+  ""deliveryTime"": 8,
+  ""productsCount"": 1,
+  ""productsWeight"": 0.5
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","POSITIVO",""
+"3","productsCount en límite superior de primer rango","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+
+{
+  ""deliveryTime"": 10,
+  ""productsCount"": 8,
+  ""productsWeight"": 2
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","POSITIVO",""
+"4","productsCount fuera de rango (inválido funcional)","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""deliveryTime"": 10,
+  ""productsCount"": -1,
+  ""productsWeight"": 2
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK ","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","positivo",""
+"5","productsWeight inválido (negativo)","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""deliveryTime"": 10,
+  ""productsCount"": 5,
+  ""productsWeight"": -3
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","positivo",""
+"6","deliveryTime inválido (tipo incorrecto)","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""deliveryTime"": ""nueve"",
+  ""productsCount"": 5,
+  ""productsWeight"": 3
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","positivo",""
+"7","Falta deliveryTime","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""productsCount"": 5,
+  ""productsWeight"": 3
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","positivo",""
+"8","Body con estructura inválida","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+X","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","positivo",""
+"9","No se puede realizar entrega (isItPossibleToDeliver = false)","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""deliveryTime"": 3,
+  ""productsCount"": 100,
+  ""productsWeight"": 200
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 5,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 5
+}","positivo",""
+"10","Validación de tipo incorrecto en productsWeight","1. Existe un kit válldo en of sistema
+ (ejemplo: id=7).
+2 El usuario tiene acceso a
+API mediante Postman
+.3. La variable ((baseurl)) esla
+contigurada correctament","Método + Endpoint:
+POST /order-and-go/v1/deliver
+{
+  ""deliveryTime"": 10,
+  ""productsCount"": 5,
+  ""productsWeight"": ""cinco""
+}","Abrir Postman
+Seleccionar POST
+Introducir endpoint
+Pegar body
+Enviar request","200 OK","{
+    ""name"": ""Order and Go"",
+    ""isItPossibleToDeliver"": true,
+    ""hostDeliveryCost"": 3,
+    ""toBeDeliveredTime"": {
+        ""min"": 20,
+        ""max"": 25
+    },
+    ""clientDeliveryCost"": 0
+}","POSITIVO",""
