@@ -1,0 +1,31 @@
+,Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4
+0,Lista de comprobación y resultados de las pruebas: pruebas de diseño,,,,
+1,№,Descripción de la supervisión,"Chromen
+800x600",Firefox 1920x1080,Enlace al informe de errores
+2,1,"El estado inicial del formulario de pedido: se elige la tarifa ""Casual"" y los campos ""Agregar licencia de conducir"" y ""Método de pago"" están vacíos.",APROBADO,APROBADO,
+3,2,"Hay tres modo : ""Casual"", ""Camping"" y ""De lujo"".",APROBADO,APROBADO,
+4,3,"ahi tres tipos de carros  (gris, azul,  verde )",aPROBADO,APROBADO,
+5,4,"ahi 3 tipos de marca de automovil  ( BMW , AUDI , PORCHE ) ",APROBADO,APROBADO,
+6,5,"existen tres tipos de tarifa  "" $2.45 - $4 - $10 "" ",APROBADO,APROBADO,
+7,6,"el modo "" casual "" es solo negocios, nada mas ",APROBADO,APROBADO,
+8,7,"el modo camping "" para viajar "" ",APROBADO,APROBADO,
+9,8,"el modo de lujo "" brillo, poder, esplendor "" ",APROBADO,APROBADO,
+10,9,"el modo "" casual "" tiene modo de espera gratuito 4 a 15 minutos ",APROBADO,APROBADO,
+11,10,"el tiempo de espera gratuito del modo "" camping "" es de 4 a 12 minutios ",APROBADO,APROBADO,
+12,11,"el tiempo gratuido del modo "" lujo "" es de 4 a 10 minutos """,APROBADO,APROBADO,
+13,12,"el modo casual tiene "" camara y cargador de trelefono """,APROBADO,APROBADO,
+14,13,"el modo de camping tiene  "" bluetooth, puertas, equipo camping """,APROBADO,APROBADO,
+15,14,"el modo lujotiene "" musica ligera y bebida parfa invitados """,APROBADO,APROBADO,
+16,16,"ahi un boton de flecha hacia atras "" en la parte superior izquierda "" que indica que puede echar para atras ",APROBADO,APROBADO,
+17,17,el campo agregar lincencia es selecionable para proceder  para agregar cambos ,APROBADO,APROBADO,
+18,18,"agregar licencia "" Nombre, apellido ,fecha y numero "" ",APROBADO,APROBADO,
+19,19,"agregar licencia "" botones Agregar, cancelar y cerrar "" ",APROBADO,APROBADO,
+20,20,verificar agregar tarjeta  ,ARPOBADO,APROBADO,
+21,21,"verificar agregar tarjeta "" campo numero "" ",APROBADO,APROBADO,
+22,22,"verificar campo codigo "" agregar tarjeta "" Boton agregar, cancelar y cerrar """,APROBADO,APROBADO,
+23,23,"Ventana "" automovil reservado"" marca de carro, boton cerrar, inf del viaje, direcion del automovil ",APROBADO,APROBADO,
+24,24,"verificar Boton metodo de pago y reservar "" esta en azul y comple con su funcion "" ",APROBADO,APROBADO,
+25,25,"verificar sefuro que quieres cancelar el viaje Botones "" No, gris   Si, azul "" ",APROBADO,APROBADO,
+26,26,"verificar ventana de viaje cancelado boton "" entendido "" ",APROBADO,APROBADO,
+27,27,verificar que la tarifa lujo no se encuentra selecccionada por defecto al abrir el formulario de reserva,NO APROBADO,NO APROBADO,B1-7
+28,28,Los vehículos se muestran en el mapa en el formulario de reserva de “Compartir automóvil” al abrir la pantalla de solicitud del viaje.,NO APROBADO,NO APROBADO,B1-8
