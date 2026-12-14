@@ -1,0 +1,64 @@
+,"Casos de prueba y pruebas: la lógica del botón ""Reservar""",Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8
+0,,,,,,,,,
+1,ID del caso de prueba,Nombre del caso de prueba,Precondiciones,Número de pasos,Descripción de los pasos,Resultado esperado,Versión,Estado,Enlace al informe de errores
+2,p-1,"Comprobación de la lógica del botón de reserva al rellenar todos los campos obligatorios del formulario de reserva.
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón Reservar",1,Agregar licencia de conducir,"Texto en el botón ""Reservar""
+El recorrido será de ... kilómetros y se hará en ... minutos
+
+Al hacer clic en el botón, se abre la ventana ""Automóvil reservado""
+","Firefox
+1920x1080
+",APROBADO,
+3,,,,2,Agregar tarjeta bancaria,,,,
+4,,,,3,Hacer clic en el botón de reserva,,,,
+5,p-2,comprobacion de la logica del boton de reserva al rellenar todos los campos obligatorios del formulario de reserva excepto el de licencia de conducir ,"1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón Reservar",1,agregar tarjeta bancaria," 
+         
+Texto en el botón ""Reservar""
+El recorrido será de 3 kilómetros y se hará en 4 minutos      Al hacer clic en el boton reservar se abre la ventana agregar licencia de conducir",chrome (600 x 800),no aprobado,B1-9
+6,,,,2,hacer clic en el boton reserva,,,,
+7,,,,,,,,,
+8,,,,,,,,,
+9,,,,,,,,,
+10,p-3,"Verificación de la lógica del botón de reserva cuando todos los campos y direcciones obligatorios están completos, excepto el método de pago
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón Reservar",1,agregar licencia," Agregar método de pago y reservar
+El recorrido será de 3 kilómetros y
+se hará en 4minutos.   Aparece la ventana
+""Tarjeta agregada""",chrome (600 x 800),"no aprobado
+",B1-10
+11,,,,2,hacer clic boton reserva,,,,
+12,,,,,,,,,
+13,,,,,,,,,
+14,,,,,,,,,
+15,p-4,"Verificación de la lógica cuando todos los campos obligatorios están completos y se eliminan todas las direcciones
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón Reservar",1,agregar licencia de conducir ,"Agregar direcciones y reservar.                                              No se puede hace clic en el boton reservar el formulario de reserva se cierra automaticamente al borrar los campos desde y hasta, impidiendo verificar el estado del boton",chrome (600 x 800),omitido,omitido porque no fue posible completar la validación esperada debido a un bloqueo en el flujo de prueba.
+16,,,,2,agregar tarjeta bancaria,,,,
+17,,,,3,borrar direcciones en campo desde y hasta,,,,
+18,,,,,,,,,
+19,,,,,,,,,
+20,p-5,"Verificación de la lógica cuando no se completan los campos obligatorios y se eliminan las direcciones
+","1. Ir al banco de pruebas
+2. Ingresar ""1917 Bay St"" en el campo Desde
+3. Ingresar ""615 S Broadway"" en el campo Hasta
+4. Elegir el modo Personal
+5. Elegir Automóvil compartido como el tipo de transporte
+6. Hacer clic en el botón Reservar",1,borrar las direcciones en campos desde y hasta,"Agregar licencia de conducir y reservar aparece la ventana agregar licencia de conducir, el formulario de reserva se cierra automaticamente al borrar los campos desde y hasta, impidiendo verificar el estado del boton.",chrome (600 x 800),omitido,omitido porque existe un comportamiento inesperado que bloquea la validación principal del escenario
