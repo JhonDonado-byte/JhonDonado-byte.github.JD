@@ -1,0 +1,31 @@
+,Campo,Nombre de clase,Límite,Datos de prueba dentro de la clase (contenido del campo),Datos de prueba en los límites (contenido del campo),Explicación,Estado
+0,Nombre,Inválido,Menos de 2 caracteres,A,A,Debe mostrar “Introduce un nombre correcto” y resaltar el campo en rojo.,NO APROBADO
+1,Nombre,Inválido,Más de 15 caracteres,abcdefghijklmnop,abcdefghijklmnop,No debe aceptar más de 15 caracteres.,NO APROBADO
+2,Nombre,Inválido,Caracteres no permitidos,name123,name@,No debe aceptar números ni símbolos no permitidos.,NO APROBADO
+3,Apellido,Válido,2–15 caracteres,donado rojas,Jo / abcdefghijkl mno,"Acepta letras latinas, espacios y guiones.",APROBADO
+4,Apellido,Inválido,Menos de 2 caracteres,D,D,Debe mostrar “Introduce un apellido válido” y resaltar el campo en rojo.,NO APROBADO
+5,Apellido,Inválido,Más de 15 caracteres,abcdefghijklmnop,abcdefghijklmnop,No debe aceptar más de 15 caracteres.,NO APROBADO
+6,Apellido,Inválido,Caracteres no permitidos,donado123,donado@,No debe aceptar números ni símbolos no permitidos.,NO APROBADO
+7,Dirección,Válida,5–50 caracteres,"Calle 10, casa 25",Calle / una dirección de 50 caracteres,"Acepta letras, números, espacios, guiones, puntos y comas.",APROBADO
+8,Dirección,Inválida,Menos de 5 caracteres,Casa,Casa,Debe mostrar “Introduce una dirección válida” y resaltar el campo en rojo.,NO APROBADO
+9,Dirección,Válida,Espacios al inicio y al final,Calle 10,Calle 10,"Al quitar el foco, elimina los espacios de los extremos.",APROBADO
+10,Dirección,Inválida,Más de 50 caracteres,Una dirección de 51 caracteres,Una dirección de 51 caracteres,No debe aceptar más de 50 caracteres.,NO APROBADO
+11,Dirección,Inválida,Caracteres no permitidos,Calle@10,Calle@,Debe rechazar símbolos no permitidos y mostrar el mensaje de error.,NO APROBADO
+12,Estación de metro,Válida,Estación existente,Nombre de una estación de Los Ángeles,Seleccionar una estación de las sugerencias,Debe mostrar sugerencias y permitir seleccionar una estación válida.,APROBADO
+13,Estación de metro,Inválida,Campo vacío,Vacío,Vacío,"Al ser obligatorio, no debe permitir avanzar sin seleccionar una estación.",NO APROBADO
+14,Teléfono,Válido,10–12 caracteres,1234567890,1234567890 / 123456789012,"Acepta números y el símbolo +, con longitud de 10 a 12 caracteres.",APROBADO
+15,Teléfono,Inválido,Menos de 10 caracteres,123456789,123456789,Debe mostrar “Introduce un número de teléfono válido” y resaltar el campo en rojo.,NO APROBADO
+16,Teléfono,Inválido,Más de 12 caracteres,1234567890123,1234567890123,No debe aceptar más de 12 caracteres.,NO APROBADO
+17,Teléfono,Inválido,Caracteres no permitidos,12345abcde,12345abcde,No debe aceptar letras ni símbolos distintos de +.,NO APROBADO
+18,Fecha de entrega,Válida,Desde el día siguiente,Seleccionar mañana,Fecha de mañana / una fecha futura,El calendario debe abrirse en el mes actual y permitir seleccionar desde mañana.,APROBADO
+19,Fecha de entrega,Inválida,Fecha anterior al límite,Intentar seleccionar hoy o una fecha pasada,Fecha de hoy,No debe permitir elegir fechas anteriores a mañana.,NO APROBADO
+20,Fecha de entrega,Válida,Selección mediante calendario,Elegir una fecha futura,Seleccionar una fecha y luego otra,El valor aparece inmediatamente y el campo queda resaltado en azul.,APROBADO
+21,Fecha de entrega,Inválida,Entrada manual,Escribir una fecha en el campo,Intentar escribir una fecha directamente,El campo no debe permitir introducir la fecha manualmente.,NO APROBADO
+22,Periodo de alquiler,Válido,1–7 días,Seleccionar 3 días,1 día / 7 días,La lista debe permitir elegir periodos entre 1 y 7 días.,APROBADO
+23,Periodo de alquiler,Inválido,Sin selección,No seleccionar ningún periodo,Campo vacío,"Al ser obligatorio, no debe permitir realizar el pedido sin elegir un periodo.",NO APROBADO
+24,Color,Válido,Negro o gris,Seleccionar negro,Seleccionar gris,Debe permitir elegir cualquiera de los colores disponibles.,APROBADO
+25,Color,Válido,Ambos colores,Seleccionar negro y gris,Marcar ambas casillas,Debe permitir seleccionar los dos colores al mismo tiempo.,APROBADO
+26,Color,Válido,Sin selección,No marcar ninguna casilla,Ninguna opción marcada,Debe permitir continuar porque el campo es opcional.,APROBADO
+27,Comentario,Válido,0–24 caracteres,Entregar por la tarde,Vacío / comentario de 24 caracteres,Acepta el comentario si cumple el formato y no supera 24 caracteres.,APROBADO
+28,Comentario,Inválido,Más de 24 caracteres,Comentario de 25 caracteres,Comentario de 25 caracteres,No debe aceptar más de 24 caracteres.,NO APROBADO
+29,Comentario,Inválido,Caracteres no permitidos,Hola@123,Hola@,No debe aceptar símbolos distintos de los permitidos.,NO APROBADO
