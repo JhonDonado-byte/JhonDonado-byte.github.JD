@@ -1,0 +1,13 @@
+,Grupo de comprobaciones,Nombre de la clase,Límites,Datos de prueba dentro de la clase (contenido del campo),Datos de prueba en los límites (contenido del campo),Clarificación y optimización
+0,Grupo de comprobaciones,Nombre de la clase,Límites,Datos de prueba dentro de la clase (contenido del campo),Datos de prueba en los límites (contenido del campo),Clarificación
+1,Distancia entre las direcciones,distancia igual a 0,,"East 2nd
+Street, 601,East 2nd
+Street, 601 es igual a 0",,Se aplica velocidad media de 45 km/h
+2,Distancia entre las direcciones,distancia mayor a 0,,"1300 1st St,East 2nd
+Street, 601 es igual a 0,96",,Cambio de tramo de distancia
+3,,,,,,
+4,Hora de salida,00:01–08:00,00:01 y 08:00,05:00,"00:01, 08:00 00:00 00:02 07:59 08:01",Primer rango horario
+5,Hora de salida,08:01–12:00,08:01 y 12:00,10:00,"08:01, 12:00 08:00 08:02,11:59,12:01",Segundo rango horario
+6,Hora de salida,12:01–18:00,12:01 y 18:00,15:00,"12:01,18:00 12:00 12:02 17:59 18:01",Tercer rango horario
+7,Hora de salida,18:01–22:00,18:01 y 22:00,20:00,"18:01, 22:00, 18:00 18:02 21:59, 22:01",Cuarto rango horario
+8,Hora de salida,22:01–00:00,22:01 y 00:00,23:00,"22:01, 00:00 22:00 22:02 23:59 00:01",Último rango horario
